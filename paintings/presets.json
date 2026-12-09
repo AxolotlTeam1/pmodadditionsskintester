@@ -1,6 +1,7 @@
 {
   "version": 1,
   "presets": [
-    { "name": "Cave Johnson", "file": "cavejohnson.png" }
+    { "name": "Cave Johnson", "file": "cavejohnson.png" },
+    { "name": "地獄の酒", "file": "devilalcohol.png" }
   ]
 }
