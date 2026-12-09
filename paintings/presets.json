@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "presets": [
+    { "name": "Cave Johnson", "file": "cavejohnson.png" }
+  ]
+}
