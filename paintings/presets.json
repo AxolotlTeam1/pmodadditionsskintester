@@ -2,6 +2,11 @@
   "version": 1,
   "presets": [
     { "name": "Cave Johnson", "file": "cavejohnson.png" },
-    { "name": "地獄の酒", "file": "devilalcohol.png" }
+    { "name": "地獄の酒", "file": "devilalcohol.png" },
+    { "name": "Heart in flame", "file": "heartinflame.png" },
+    { "name": "The Axolotl", "file": "theaxolotl.png" },
+    { "name": ":)", "file": "legend.png" },
+    { "name": "The Moron", "file": "themoron.png" },
+    { "name": "Skyscraper", "file": "skyscraper.png" },
   ]
 }
