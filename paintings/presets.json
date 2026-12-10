@@ -9,5 +9,6 @@
     { "name": "The Moron", "file": "themoron.png" },
     { "name": "Skyscraper", "file": "skyscraper.png" },
     { "name": "Hazard Identification Card", "file": "hazardidentificationcard.png" },
+    { "name": "Spoiler", "file": "spoiler.png", "author": "Ser" },
   ]
 }
